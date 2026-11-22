@@ -154,7 +154,7 @@ code {
   background-color: orange;
   padding:10px;
   text-align: left;
-  margin:5px;
+  margin:6px;
   color:black
 }
 .list p {
@@ -215,7 +215,14 @@ code {
 }
 .card{
   border-radius:10px;
-  padding:10px
+  padding:10px;
+  
+}
+.form-tambah-update-todo button{
+  background-color: black;
+  display:flex;
+  margin-top:7px;
+  
 }
 .detail{
   margin:30px auto;
@@ -258,4 +265,9 @@ code {
 .tombol-aksi button{
   background-color: red;
   border-radius: 10px;
+  padding:5px;
+  height: 30px;
+  font-size: 14px;
+  box-sizing: border-box;
+  white-space: nowrap;
 }

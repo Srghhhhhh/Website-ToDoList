@@ -42,7 +42,6 @@ function TodoForm({ onAdd, onUpdate, onClose, initialData }) {
             deadline
         }
 
-        // Membedakan tambah dan update
         if (initialData) {
             onUpdate(todoBaru)
         } else {
@@ -106,14 +105,15 @@ function TodoForm({ onAdd, onUpdate, onClose, initialData }) {
 
                     {error && <p role="alert">{error}</p>}
 
-                    <button className="card" type="submit">
-                        {initialData ? 'Simpan Perubahan' : 'Simpan Todo'}
-                    </button>
+                    <div className="form-tambah-update-todo">
+                        <button className="card" type="submit">
+                            {initialData ? 'Simpan Perubahan' : 'Simpan Todo'}
+                        </button>
 
-                    <button className="card" type="button" onClick={onClose}>
-                        Batal
-                    </button>
-
+                        <button className="card" type="button" onClick={onClose}>
+                            Batal
+                        </button>
+                    </div>
                 </form>
             </div>
         </>
